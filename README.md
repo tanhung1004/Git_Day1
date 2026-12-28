@@ -27,3 +27,7 @@ Open the local Vite address printed in the terminal (usually `http://127.0.0.1:5
 Demo login: `admin@hugis.local` / `hugis123`.
 
 The API keeps products and sessions in memory. Restarting the API resets them. This demo login is for local learning only, not production authentication.
+
+
+//tạo ra thử pr 
+PR practice: review changes before merging them into main.
